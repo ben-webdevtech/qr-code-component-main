@@ -12,9 +12,9 @@ body {
 }
 
 .container {
-    max-width: 260px;
-    margin: 50px auto;
-    padding: 10px;
+    max-width: 375px;
+    margin: 20vh auto;
+    padding: 20px;
     background-color: white;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
@@ -31,7 +31,8 @@ body {
     border-radius: 10px;
 }
 
-h4 {
+h1 {
+    font-size: 20px;
     margin-bottom: 10px;
     font-weight: 700;
 }
